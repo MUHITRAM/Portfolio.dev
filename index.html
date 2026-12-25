@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Muhit Ram — QA Engineer specializing in Playwright automation, JavaScript, API testing and quality engineering." />
+  <title>Muhit Ram | QA Engineer & Automation Tester</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-glow"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Muhit Ram home"><span class="brand-mark">M</span><span>muhit<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
+      <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO QA / SDET OPPORTUNITIES</div>
+        <p class="intro-label">HELLO, I'M</p>
+        <h1>Muhit Ram<span class="accent">.</span></h1>
+        <h2>QA Engineer <span class="muted">&</span><br><span class="gradient-text">Automation Tester</span></h2>
+        <p class="hero-description">I build reliable test automation, uncover meaningful defects, and help teams ship better software. Focused on Playwright, JavaScript, API testing, and practical quality engineering.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-quiet" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/MUHITRAM" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <span class="social-divider"></span>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <span class="social-divider"></span><span class="location">India · IST</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Automation testing code illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="visual-card">
+          <div class="terminal-top"><span></span><span></span><span></span><small>quality.spec.js</small></div>
+          <div class="terminal-code">
+            <p><i>01</i> <b>test</b>(<em>'user journey'</em>, <b>async</b> ({ page }) =&gt; {'{'}</p>
+            <p><i>02</i> &nbsp; <b>await</b> page.goto(<em>'/application'</em>);</p>
+            <p><i>03</i> &nbsp; <b>await</b> page.getByRole(</p>
+            <p><i>04</i> &nbsp;&nbsp;&nbsp; <em>'button'</em>, {'{'} name: <em>'Submit'</em> {'}'}</p>
+            <p><i>05</i> &nbsp; ).click();</p>
+            <p><i>06</i> &nbsp; <b>await</b> expect(page).toHaveURL(</p>
+            <p><i>07</i> &nbsp;&nbsp;&nbsp; /success/</p>
+            <p><i>08</i> &nbsp; );</p>
+            <p><i>09</i> {'}'});</p>
+          </div>
+          <div class="terminal-result"><span>✓</span> 1 test passed <small>2.4s</small></div>
+        </div>
+        <div class="floating-chip chip-playwright"><span>◈</span> Playwright</div>
+        <div class="floating-chip chip-api"><span>⌘</span> API testing</div>
+        <div class="visual-caption">QUALITY IS BUILT IN, NOT TESTED IN.</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-kicker">01 / ABOUT ME</div>
+      <div class="section-heading-row">
+        <h2>Curious by nature.<br><span class="muted">Quality by practice.</span></h2>
+        <div class="about-copy">
+          <p>I'm a QA Engineer with <strong>2 years of experience</strong> across manual testing, web automation, and API validation. I enjoy turning complex user journeys into clear, repeatable test scenarios.</p>
+          <p>My current focus is building maintainable automation with <strong>Playwright and JavaScript</strong>, strengthening CI workflows, and using AI-assisted tools thoughtfully to reduce repetitive QA effort.</p>
+        </div>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric"><strong>2<span>+</span></strong><small>Years in QA</small></div>
+        <div class="metric"><strong>40<span>%</span></strong><small>Regression effort reduced*</small></div>
+        <div class="metric"><strong>Web <span>&</span> API</strong><small>Testing coverage</small></div>
+        <div class="metric"><strong>End-to-end</strong><small>Quality mindset</small></div>
+      </div>
+      <p class="footnote">*Reported outcome from an automation framework developed in my current role.</p>
+    </section>
+
+    <section class="experience-section" id="experience">
+      <div class="section-wrap">
+        <div class="section-kicker">02 / EXPERIENCE</div>
+        <div class="section-heading-row"><h2>Where I've<br><span class="muted">made an impact.</span></h2><p class="section-side-note">Learning, building, validating<br>and improving with every release.</p></div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">CURRENT ROLE</div>
+            <div class="timeline-main">
+              <div class="timeline-title"><h3>Junior Software Tester</h3><span class="pill">Present</span></div>
+              <p class="company">RGS Construction Technologies</p>
+              <ul>
+                <li>Develop and maintain a Playwright + JavaScript automation framework for construction-focused web workflows.</li>
+                <li>Perform functional, smoke, sanity, regression, usability, and compatibility testing across web portals and Windows applications.</li>
+                <li>Validate APIs, request payloads, and status codes; document defects in Jira with supporting evidence.</li>
+                <li>Support pre-production and UAT activities, and integrate automated checks with CI workflows and reporting.</li>
+                <li>Built automation that reduced manual regression effort by approximately 40%.</li>
+              </ul>
+              <div class="tag-row"><span>Playwright</span><span>JavaScript</span><span>API Testing</span><span>Jira</span><span>CI/CD</span><span>Allure</span></div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">EARLIER EXPERIENCE</div>
+            <div class="timeline-main">
+              <h3>Software Tester Trainee</h3>
+              <p class="company">PayTabs Global</p>
+              <ul>
+                <li>Supported testing of payment and POS-related user journeys, including transaction history and order flows.</li>
+                <li>Used Selenium with Java and Postman to execute UI and API checks and report issues.</li>
+              </ul>
+              <div class="tag-row"><span>Selenium</span><span>Java</span><span>Postman</span><span>Payment workflows</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap projects-section" id="projects">
+      <div class="section-kicker">03 / SELECTED WORK</div>
+      <div class="section-heading-row"><h2>Projects that show<br><span class="muted">how I think.</span></h2><p class="section-side-note">A mix of automation engineering<br>and hands-on product testing.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-top"><span class="project-number">01</span><span class="project-type">AUTOMATION FRAMEWORK</span></div>
+          <div class="project-art framework-art"><div class="framework-window"><div class="mini-window-head"><span></span><span></span><span></span></div><div class="framework-lines"><b></b><i></i><b></b><i></i><i></i><b></b></div><div class="framework-check">✓</div></div><div class="art-orbit"></div></div>
+          <h3>Construction Workflow Automation</h3>
+          <p>Created a Playwright and JavaScript framework to automate repeatable web workflows for a construction-focused product, improving regression efficiency and test consistency.</p>
+          <div class="tag-row"><span>Playwright</span><span>JavaScript</span><span>Allure</span><span>Jenkins</span></div>
+          <div class="project-outcome"><span>KEY OUTCOME</span><strong>~40% less manual regression effort</strong></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">02</span><span class="project-type">MOBILE APP QA</span></div>
+          <div class="project-art mobile-art"><div class="phone-frame"><div class="phone-notch"></div><div class="phone-screen"><div class="phone-logo">✦</div><div class="phone-bar"></div><div class="phone-bar short"></div><div class="phone-input"></div><div class="phone-input"></div><div class="phone-button"></div></div></div><span class="mobile-cross">×</span><span class="mobile-check">✓</span></div>
+          <h3>StarWarsApp – QA Assignment</h3>
+          <p>Tested a React Native Android app and identified usability and permission-handling issues around registration, location access, and landscape layouts.</p>
+          <div class="tag-row"><span>Mobile QA</span><span>Android</span><span>Exploratory Testing</span></div>
+          <div class="project-outcome"><span>FOCUS</span><strong>Permissions · UI · Usability</strong></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">03</span><span class="project-type">PAYMENTS QA</span></div>
+          <div class="project-art payment-art"><div class="payment-card"><div class="payment-chip"></div><div class="payment-number">•••• &nbsp; •••• &nbsp; ••••</div><div class="payment-bottom"><span>PAYMENT FLOW</span><b>✓</b></div></div><div class="payment-ring"></div></div>
+          <h3>Payment & POS Workflow Testing</h3>
+          <p>Validated payment-related scenarios, transaction history, and order issues through UI checks and API testing during trainee experience.</p>
+          <div class="tag-row"><span>Selenium</span><span>Java</span><span>Postman</span><span>API</span></div>
+          <div class="project-outcome"><span>FOCUS</span><strong>Transaction accuracy & reliability</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills-section" id="skills">
+      <div class="section-wrap">
+        <div class="section-kicker">04 / TOOLKIT</div>
+        <div class="section-heading-row"><h2>Tools I use to<br><span class="muted">raise the bar.</span></h2><p class="section-side-note">A practical toolkit for testing<br>across the software lifecycle.</p></div>
+        <div class="skills-layout">
+          <div class="skill-group"><div class="skill-icon">⌘</div><div><h3>Automation</h3><p>Playwright · JavaScript · Selenium · Java · Page Object Model</p></div></div>
+          <div class="skill-group"><div class="skill-icon">⌁</div><div><h3>API & Data</h3><p>Postman · REST API validation · JSON · SQL fundamentals</p></div></div>
+          <div class="skill-group"><div class="skill-icon">◷</div><div><h3>Testing Practices</h3><p>Functional · Regression · Smoke · Sanity · UAT · Exploratory</p></div></div>
+          <div class="skill-group"><div class="skill-icon">⌘</div><div><h3>Delivery & Collaboration</h3><p>Jira · Git · GitHub · Jenkins · GitHub Actions · Allure</p></div></div>
+          <div class="skill-group"><div class="skill-icon">✳</div><div><h3>AI & Workflow</h3><p>Generative AI tools · n8n workflow automation · AI-assisted QA</p></div></div>
+          <div class="skill-group"><div class="skill-icon">◎</div><div><h3>Platforms</h3><p>Web applications · Windows applications · Android testing</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap education-section">
+      <div class="section-kicker">05 / EDUCATION & CERTIFICATIONS</div>
+      <div class="education-grid">
+        <div><h2>Always<br><span class="muted">learning.</span></h2><p class="education-degree">B.Tech – Information Technology</p><p class="education-place">Meenakshi College of Engineering · CGPA 7.81</p></div>
+        <div class="cert-list">
+          <div><span>01</span><p><strong>Playwright Automation</strong><small>SLA Institute</small></p></div>
+          <div><span>02</span><p><strong>Certified Software Tester</strong><small>QSpiders</small></p></div>
+          <div><span>03</span><p><strong>Generative AI</strong><small>Udemy</small></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <div class="section-kicker">06 / CONTACT</div>
+        <p class="contact-pretitle">HAVE A ROLE OR PROJECT IN MIND?</p>
+        <h2>Let's build<br><span class="gradient-text">quality together.</span></h2>
+        <p class="contact-description">I'm interested in QA Engineer, QA Automation Engineer, and SDET opportunities. If you think I could be a good fit for your team, I'd love to connect.</p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:YOUR_EMAIL@example.com">Email me <span>↗</span></a>
+          <a class="button button-quiet" href="https://github.com/MUHITRAM" target="_blank" rel="noreferrer">View GitHub <span>↗</span></a>
+        </div>
+        <div class="contact-foot"><span>MUHIT RAM · QA ENGINEER</span><a href="#home">BACK TO TOP ↑</a><span>© <span id="year"></span></span></div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
